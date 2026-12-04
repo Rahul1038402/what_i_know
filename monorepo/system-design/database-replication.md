@@ -1,7 +1,7 @@
 ---
 difficulty: medium
-last_sent: '2026-11-12T08:44:39.902621+00:00'
-review_count: 6
+last_sent: '2026-12-04T02:26:26.478019+00:00'
+review_count: 7
 tags:
 - replication
 - database
