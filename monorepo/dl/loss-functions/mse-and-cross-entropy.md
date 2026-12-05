@@ -1,7 +1,7 @@
 ---
 difficulty: medium
-last_sent: '2026-11-04T07:54:07.892114+00:00'
-review_count: 9
+last_sent: '2026-12-05T09:40:07.560945+00:00'
+review_count: 10
 tags:
 - loss-functions
 - mse
