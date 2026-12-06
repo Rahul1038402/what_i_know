@@ -1,7 +1,7 @@
 ---
 difficulty: hard
-last_sent: '2026-11-03T08:26:03.166951+00:00'
-review_count: 8
+last_sent: '2026-12-06T09:20:58.956709+00:00'
+review_count: 9
 tags:
 - consistent-hashing
 - distributed-systems
