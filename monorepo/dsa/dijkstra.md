@@ -1,7 +1,7 @@
 ---
 difficulty: medium
-last_sent: '2026-11-11T08:11:02.810611+00:00'
-review_count: 5
+last_sent: '2026-12-07T10:24:26.487970+00:00'
+review_count: 6
 tags:
 - graph
 - shortest-path
