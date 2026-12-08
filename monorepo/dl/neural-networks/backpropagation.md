@@ -1,7 +1,7 @@
 ---
 difficulty: medium
-last_sent: '2026-10-23T06:23:18.061515+00:00'
-review_count: 7
+last_sent: '2026-12-08T12:15:34.572085+00:00'
+review_count: 8
 tags:
 - neural-networks
 - backpropagation
