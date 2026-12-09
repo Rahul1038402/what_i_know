@@ -1,7 +1,7 @@
 ---
 difficulty: easy
-last_sent: '2026-11-21T08:40:28.703900+00:00'
-review_count: 7
+last_sent: '2026-12-09T13:25:23.645379+00:00'
+review_count: 8
 tags:
 - neural-networks
 - mlp
