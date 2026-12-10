@@ -1,7 +1,7 @@
 ---
 difficulty: medium
-last_sent: '2026-11-23T09:36:41.962169+00:00'
-review_count: 6
+last_sent: '2026-12-10T15:52:38.553437+00:00'
+review_count: 7
 tags:
 - segmentation
 - segnet
