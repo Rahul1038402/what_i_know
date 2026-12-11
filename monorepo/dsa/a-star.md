@@ -1,7 +1,7 @@
 ---
 difficulty: hard
-last_sent: '2026-11-20T08:59:42.962676+00:00'
-review_count: 7
+last_sent: '2026-12-11T16:59:34.996856+00:00'
+review_count: 8
 tags:
 - graph
 - shortest-path
