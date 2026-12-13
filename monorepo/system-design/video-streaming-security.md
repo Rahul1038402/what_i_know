@@ -1,7 +1,7 @@
 ---
 difficulty: medium
-last_sent: '2026-11-22T08:39:36.751827+00:00'
-review_count: 7
+last_sent: '2026-12-13T14:54:22.014105+00:00'
+review_count: 8
 tags:
 - streaming
 - security
