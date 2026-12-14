@@ -1,7 +1,7 @@
 ---
 difficulty: easy
-last_sent: '2026-11-05T08:20:11.607584+00:00'
-review_count: 6
+last_sent: '2026-12-14T16:13:58.511953+00:00'
+review_count: 7
 tags:
 - optimization
 - gradient-descent
