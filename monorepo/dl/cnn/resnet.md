@@ -1,7 +1,7 @@
 ---
 difficulty: hard
-last_sent: '2026-11-09T08:33:04.761796+00:00'
-review_count: 7
+last_sent: '2026-12-16T12:48:00.165439+00:00'
+review_count: 8
 tags:
 - cnn
 - resnet
