@@ -1,7 +1,7 @@
 ---
 difficulty: medium
-last_sent: '2026-11-17T09:39:39.864633+00:00'
-review_count: 8
+last_sent: '2026-12-17T07:40:29.725705+00:00'
+review_count: 9
 tags:
 - pattern
 - two-pointers
