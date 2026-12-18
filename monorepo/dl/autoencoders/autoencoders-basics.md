@@ -1,7 +1,7 @@
 ---
 difficulty: medium
-last_sent: '2026-10-30T07:38:43.386038+00:00'
-review_count: 6
+last_sent: '2026-12-18T07:01:44.188331+00:00'
+review_count: 7
 tags:
 - autoencoder
 - unsupervised
