@@ -1,7 +1,7 @@
 ---
 difficulty: medium
-last_sent: '2026-11-14T07:55:23.470782+00:00'
-review_count: 5
+last_sent: '2026-12-19T06:49:45.660910+00:00'
+review_count: 6
 tags:
 - cnn
 - convolution
