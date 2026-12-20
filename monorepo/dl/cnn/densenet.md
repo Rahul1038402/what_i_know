@@ -1,7 +1,7 @@
 ---
 difficulty: hard
-last_sent: '2026-11-13T08:37:28.356843+00:00'
-review_count: 7
+last_sent: '2026-12-20T06:56:57.967557+00:00'
+review_count: 8
 tags:
 - cnn
 - densenet
