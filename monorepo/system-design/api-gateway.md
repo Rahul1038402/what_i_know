@@ -1,7 +1,7 @@
 ---
 difficulty: easy
-last_sent: '2026-11-06T08:23:11.542681+00:00'
-review_count: 6
+last_sent: '2026-12-21T07:44:17.117395+00:00'
+review_count: 7
 tags:
 - api-gateway
 - microservices
