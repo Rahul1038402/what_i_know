@@ -1,7 +1,7 @@
 ---
 difficulty: hard
-last_sent: '2026-11-02T08:04:48.416096+00:00'
-review_count: 7
+last_sent: '2026-12-22T07:51:34.194456+00:00'
+review_count: 8
 tags:
 - autoencoder
 - vae
