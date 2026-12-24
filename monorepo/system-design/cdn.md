@@ -1,7 +1,7 @@
 ---
 difficulty: easy
-last_sent: '2026-11-27T10:00:42.689321+00:00'
-review_count: 6
+last_sent: '2026-12-24T07:46:36.195584+00:00'
+review_count: 7
 tags:
 - cdn
 - performance
