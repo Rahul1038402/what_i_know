@@ -1,7 +1,7 @@
 ---
 difficulty: hard
-last_sent: '2026-11-30T10:25:52.315059+00:00'
-review_count: 8
+last_sent: '2026-12-26T07:41:53.535352+00:00'
+review_count: 9
 tags:
 - cnn
 - inception
