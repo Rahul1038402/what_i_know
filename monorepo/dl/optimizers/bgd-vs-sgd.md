@@ -1,7 +1,7 @@
 ---
 difficulty: medium
-last_sent: '2026-12-02T23:14:42.926156+00:00'
-review_count: 7
+last_sent: '2026-12-27T07:40:10.521430+00:00'
+review_count: 8
 tags:
 - optimization
 - sgd
