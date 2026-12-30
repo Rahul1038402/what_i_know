@@ -1,7 +1,7 @@
 ---
 difficulty: medium
-last_sent: '2026-11-08T07:50:06.736354+00:00'
-review_count: 8
+last_sent: '2026-12-30T08:25:10.070296+00:00'
+review_count: 9
 tags:
 - caching
 - performance
